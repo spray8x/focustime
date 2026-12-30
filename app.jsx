@@ -22,7 +22,7 @@ export default function StudyPomodoroApp() {
   const [isLoadingPlaylist, setIsLoadingPlaylist] = useState(false);
   
   // Add your YouTube API key here:
-  const API_KEY = 'AIzaSyAmX9h3hg3dYgyKwTFn_D7ybL417wycfsM';
+  const API_KEY = ''; // paste a YouTube Data API v3 key here locally — never commit it
 
   useEffect(() => {
     const tag = document.createElement('script');
